@@ -1,7 +1,7 @@
 # Draft Statement of Claim — Fiduciary Breach & Continuing Wrongs (1609 Champlain Encounter & 1613 Two Row Wampum (Kaswentha) to 2026)
 
 > **DRAFT FOR QUALIFIED COUNSEL REVIEW — NOT FILED — NOT LEGAL ADVICE — PENDING VERIFICATION**
-> Campaign: turtle-island-ca-haudenosaunee-master-litigation | Offender: Canada (Crown in Right of Canada) & Crown in Right of Ontario | Affected: Haudenosaunee Confederacy (Six Nations of the Grand River, Tyendinaga, Oneida, Onondaga, Cayuga, Seneca, Tuscarora) | Updated: 2026-12-30
+> Campaign: turtle-island-ca-on-qc-haudenosaunee-master-litigation | Offender: Canada (Crown in Right of Canada) & Crown in Right of Ontario | Affected: Haudenosaunee Confederacy (Six Nations of the Grand River, Tyendinaga, Oneida, Onondaga, Cayuga, Seneca, Tuscarora) | Updated: 2026-12-30
 
 ## 1. Retroactive Historical Spine
 

@@ -1,7 +1,7 @@
 # Draft Federal Court Notice of Application — Judicial Review (Bill C-39 (S.C. 2026, c. 36) & HDI / Six Nations Land Rights (2025-26))
 
 > **DRAFT FOR QUALIFIED COUNSEL REVIEW — NOT FILED — NOT LEGAL ADVICE — PENDING VERIFICATION**
-> Campaign: turtle-island-ca-haudenosaunee-master-litigation | Offender: Canada (Crown in Right of Canada) & Crown in Right of Ontario | Affected: Haudenosaunee Confederacy (Six Nations of the Grand River, Tyendinaga, Oneida, Onondaga, Cayuga, Seneca, Tuscarora) | Updated: 2026-12-30
+> Campaign: turtle-island-ca-on-qc-haudenosaunee-master-litigation | Offender: Canada (Crown in Right of Canada) & Crown in Right of Ontario | Affected: Haudenosaunee Confederacy (Six Nations of the Grand River, Tyendinaga, Oneida, Onondaga, Cayuga, Seneca, Tuscarora) | Updated: 2026-12-30
 
 ## 1. Nature of Draft & Parties
 

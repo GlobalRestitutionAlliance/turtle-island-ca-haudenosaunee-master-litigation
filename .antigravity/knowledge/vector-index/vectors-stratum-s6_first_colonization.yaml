@@ -1,5 +1,5 @@
 vector_index:
-  campaign: turtle-island-ca-haudenosaunee-master-litigation
+  campaign: turtle-island-ca-on-qc-haudenosaunee-master-litigation
   engine: retroactive_vein_strata_engine v1.0.0
   stratum: S6_FIRST_COLONIZATION
   total_vectors: 1
@@ -46,7 +46,7 @@ vector_index:
     - HAU-0009
     - HAU-VEC-0002
     primary_source: Oral Confederacy archive & Dutch archival leads (PENDING_PRIMARY_SOURCE)
-    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation
     source_families:
     - government_archive
     - research_lead

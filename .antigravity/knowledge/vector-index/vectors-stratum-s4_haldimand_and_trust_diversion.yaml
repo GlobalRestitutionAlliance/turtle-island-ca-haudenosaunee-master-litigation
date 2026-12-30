@@ -1,5 +1,5 @@
 vector_index:
-  campaign: turtle-island-ca-haudenosaunee-master-litigation
+  campaign: turtle-island-ca-on-qc-haudenosaunee-master-litigation
   engine: retroactive_vein_strata_engine v1.0.0
   stratum: S4_HALDIMAND_AND_TRUST_DIVERSION
   total_vectors: 3
@@ -45,7 +45,7 @@ vector_index:
     - HAU-VEC-0001
     - HAU-VEC-0002
     primary_source: Six Nations Trust Fund archival record (PENDING_PRIMARY_SOURCE)
-    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation
     source_families:
     - government_archive
     - research_lead
@@ -103,7 +103,7 @@ vector_index:
     - HAU-0012
     - HAU-VEC-0002
     primary_source: Haldimand Proclamation 1784 (PENDING_PRIMARY_SOURCE)
-    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation
     source_families:
     - government_archive
     - research_lead
@@ -154,7 +154,7 @@ vector_index:
     - HAU-0013
     - HAU-VEC-0001
     primary_source: Royal Proclamation 1763 (local vault)
-    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation
     source_families:
     - government_archive
     - research_lead

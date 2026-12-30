@@ -1,5 +1,5 @@
 vector_index:
-  campaign: turtle-island-ca-haudenosaunee-master-litigation
+  campaign: turtle-island-ca-on-qc-haudenosaunee-master-litigation
   engine: retroactive_vein_strata_engine v1.0.0
   stratum: S2_HALDIMAND_DISPUTES_AND_LITIGATION
   total_vectors: 1
@@ -50,7 +50,7 @@ vector_index:
     - HAU-0012
     - HAU-VEC-0001
     primary_source: HDI CC39 brief (local vault); ONSC docket 1995 action (PENDING_PRIMARY_SOURCE)
-    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation
     source_families:
     - government_archive
     - research_lead

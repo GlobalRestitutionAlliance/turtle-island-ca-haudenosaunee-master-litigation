@@ -1,10 +1,10 @@
-slug: turtle-island-ca-haudenosaunee-master-litigation
-repo_path: W:/Legal/US_TURTLE_ISLAND_NATIVES/turtle-island-ca-haudenosaunee-master-litigation
+slug: turtle-island-ca-on-qc-haudenosaunee-master-litigation
+repo_path: .
 offender_iso2: CA
 offending_nation: Canada (Crown in Right of Canada) & Crown in Right of Ontario
 affected_people: Haudenosaunee Confederacy (Six Nations of the Grand River, Tyendinaga, Oneida, Onondaga, Cayuga,
   Seneca, Tuscarora)
-sister_primary_repo: turtle-island-ca-nunavut-inuit-master-litigation
+sister_primary_repo: turtle-island-ca-nu-nunavut-inuit-master-litigation
 sister_cross_refs:
 - turtle-island-ca-qc-kanienkehaka-master-litigation
 - turtle-island-us-ny-haudenosaunee-akwesasne-master-litigation

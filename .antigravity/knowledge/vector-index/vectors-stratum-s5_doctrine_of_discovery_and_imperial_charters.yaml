@@ -1,5 +1,5 @@
 vector_index:
-  campaign: turtle-island-ca-haudenosaunee-master-litigation
+  campaign: turtle-island-ca-on-qc-haudenosaunee-master-litigation
   engine: retroactive_vein_strata_engine v1.0.0
   stratum: S5_DOCTRINE_OF_DISCOVERY_AND_IMPERIAL_CHARTERS
   total_vectors: 1
@@ -56,7 +56,7 @@ vector_index:
     - HAU-VEC-0001
     - HAU-VEC-0002
     primary_source: Royal Proclamation 1763 & Treaty of Utrecht 1713 (local vault)
-    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation
     source_families:
     - government_archive
     - research_lead

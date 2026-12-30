@@ -1,5 +1,5 @@
 vector_index:
-  campaign: turtle-island-ca-haudenosaunee-master-litigation
+  campaign: turtle-island-ca-on-qc-haudenosaunee-master-litigation
   engine: retroactive_vein_strata_engine v1.0.0
   stratum: S2_CONSTITUTIONAL_AND_OMNIBUS_LINEAGE
   total_vectors: 2
@@ -54,7 +54,7 @@ vector_index:
     - HAU-0005
     - HAU-0007
     primary_source: S.C. 2012, c. 19 & S.C. 2019, c. 28 (local vault); 2018 SCC 40
-    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation
     source_families:
     - government_archive
     - research_lead
@@ -109,7 +109,7 @@ vector_index:
     - HAU-0006
     - HAU-0008
     primary_source: Supreme Court of Canada official reports (cross-ref prairies-metis/nunavut ledgers)
-    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation
     source_families:
     - government_archive
     - research_lead

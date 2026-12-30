@@ -1,5 +1,5 @@
 vector_index:
-  campaign: turtle-island-ca-haudenosaunee-master-litigation
+  campaign: turtle-island-ca-on-qc-haudenosaunee-master-litigation
   engine: retroactive_vein_strata_engine v1.0.0
   stratum: S3_CONFEDERATION_AND_ASSIMILATION
   total_vectors: 2
@@ -60,7 +60,7 @@ vector_index:
     - HAU-0011
     - HAU-0012
     primary_source: Indian Act 1876 PDF (cross-ref prairies-metis MET-GAP-047); TRC / RCAP Vols. 1–5
-    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation
     source_families:
     - government_archive
     - research_lead
@@ -110,7 +110,7 @@ vector_index:
     - HAU-0008
     - HAU-0010
     primary_source: League of Nations petitions / PC 1629 (PENDING_PRIMARY_SOURCE)
-    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation
     source_families:
     - government_archive
     - research_lead

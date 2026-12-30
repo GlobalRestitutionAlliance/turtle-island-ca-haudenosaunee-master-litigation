@@ -1,4 +1,4 @@
-# Master Armory Manifest — turtle-island-ca-haudenosaunee-master-litigation
+# Master Armory Manifest — turtle-island-ca-on-qc-haudenosaunee-master-litigation
 
 - **Vectors:** **15** (**9** vein anchors across **7** strata)
 - **Actors:** **26** | **Bidirectional Edges:** **30** | **Interlock Chains:** **3**
