@@ -1,0 +1,14 @@
+campaign: turtle-island-ca-haudenosaunee-master-litigation
+offending_nation: Canada (Crown in Right of Canada) & Crown in Right of Ontario
+offending_iso2: CA
+victim_polity: Haudenosaunee Confederacy (Six Nations of the Grand River, Tyendinaga,
+  Oneida, Onondaga, Cayuga, Seneca, Tuscarora)
+modern_anchor: Bill C-39 (S.C. 2026, c. 36) & HDI / Six Nations Land Rights (2025-26)
+origin_anchor: 1609 Champlain Encounter & 1613 Two Row Wampum (Kaswentha)
+total_vectors: 15
+vein_nodes: 9
+total_strata: 7
+total_actors: 26
+total_edges: 30
+status: PHASE_D_E_LOCAL_ONLY_NOT_ON_GITHUB
+engine: 1.0.0

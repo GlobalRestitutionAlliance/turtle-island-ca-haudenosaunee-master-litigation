@@ -1,0 +1,124 @@
+vector_index:
+  campaign: turtle-island-ca-haudenosaunee-master-litigation
+  engine: retroactive_vein_strata_engine v1.0.0
+  stratum: S3_CONFEDERATION_AND_ASSIMILATION
+  total_vectors: 2
+  last_updated: '2026-12-30T07:46:59.545049+00:00'
+  vectors:
+  - vector_id: HAU-0008
+    vector_name: Indian Act Regime (1876–present), Constitution Act 1867 s. 91(24) & Residential School / Assimilation
+      Machinery
+    historical_date: 1867-1996
+    year_start: 1867
+    year_end: 1996
+    era: S3_CONFEDERATION_AND_ASSIMILATION
+    category: Statutory Subjugation Architecture
+    significance: CRITICAL
+    stratum: S3_CONFEDERATION_AND_ASSIMILATION
+    sector: CA_Strata
+    description: 'British North America Act / Constitution Act 1867 s. 91(24) asserted exclusive federal power over
+      ''Indians, and Lands reserved for the Indians,'' operationalized by the Indian Act (S.C. 1876, c. 18): band-council
+      imposition replacing hereditary governance, pass system, potlatch/ceremony bans, enfranchisement, lawyer-hiring
+      ban (1927–1951), and the church-run Residential School system.'
+    actors_and_roles:
+    - name: Department of Indian Affairs (later INAC / ISC / CIRNAC)
+      category: AGENCY
+      role: Statutory administrator & trustee
+      interest: Control land surrenders, governance, and assimilation
+    - name: Christian Churches (Catholic, Anglican, United, Presbyterian)
+      category: CHURCH
+      role: Contracted school operators
+      interest: Conversion, funding grants, institutional control
+    - name: RCMP / North-West Mounted Police
+      category: MILITARY_POLICE
+      role: Enforcement of pass system & school removals
+      interest: Territorial pacification
+    follow_the_money: Federal land-management fees, below-market reserve surrenders, underfunded treaty annuities,
+      and uncompensated labour at schools; multibillion-dollar modern TRC/settlement liability borne by public taxpayers.
+    motive_and_quid_pro_quo: Dismantle Indigenous governance, legal capacity (1927–51 counsel ban), and land tenure
+      to clear colonial settlement and extraction.
+    beneficiaries_and_losers:
+      winners:
+      - Settler land purchasers
+      - Federal Treasury
+      - Resource licensees
+      losers:
+      - Haudenosaunee Confederacy (Six Nations of the Grand River, Tyendinaga, Oneida, Onondaga, Cayuga, Seneca,
+        Tuscarora)
+      - Survivors & intergenerational descendants
+      successors: []
+    timeline_links:
+      antecedents:
+      - 1609 Champlain Encounter & 1613 Two Row Wampum (Kaswentha)
+      aftermath:
+      - Bill C-39 (S.C. 2026, c. 36) & HDI / Six Nations Land Rights (2025-26)
+      modern_successors:
+      - Ongoing data-gathering & counsel-review draft
+    linked_vectors:
+    - HAU-0007
+    - HAU-0009
+    - HAU-0011
+    - HAU-0012
+    primary_source: Indian Act 1876 PDF (cross-ref prairies-metis MET-GAP-047); TRC / RCAP Vols. 1–5
+    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    source_families:
+    - government_archive
+    - research_lead
+    citation: Constitution Act, 1867, s. 91(24); An Act to amend and consolidate the laws respecting Indians, S.C.
+      1876, c. 18
+    evidence_hook: Data-gathering & counsel-review draft lead (not verified, not adjudicated).
+    source_artifact_id: null
+    sha256_hash: null
+    status: PENDING_PRIMARY_SOURCE
+    traceability_tier: 2
+    hardened_date: '2026-12-30'
+    vein_node: true
+  - vector_id: HAU-0011
+    vector_name: 1924 PC 1629 Overthrow of Confederacy Council & Deskaheh at League of Nations (1923)
+    historical_date: 1923-1924
+    year_start: 1923
+    year_end: 1924
+    era: S3_CONFEDERATION_AND_ASSIMILATION
+    category: Forced Regime Change
+    significance: CRITICAL
+    stratum: S3_CONFEDERATION_AND_ASSIMILATION
+    sector: CA_Strata
+    description: After Cayuga Chief Deskaheh (Levi General) traveled to Geneva to petition the League of Nations
+      for Haudenosaunee sovereignty (1923), Canada issued Order in Council PC 1629 (Sept. 1924) deploying RCMP to
+      lock the Council House and install an Indian Act elected band council.
+    actors_and_roles:
+    - name: Canada / Duncan Campbell Scott / RCMP
+      category: STATE
+      role: Overthrow architects
+      interest: Suppress international sovereignty claim
+    follow_the_money: Seized Confederacy wampum/governance control to facilitate unchallenged land & trust administration.
+    motive_and_quid_pro_quo: Eliminate diplomatic embarrassment at the League of Nations.
+    beneficiaries_and_losers:
+      winners:
+      - Canadian federal sovereignty claims
+      losers:
+      - Haudenosaunee Confederacy Council
+      successors: []
+    timeline_links:
+      antecedents:
+      - 1609 Champlain Encounter & 1613 Two Row Wampum (Kaswentha)
+      aftermath:
+      - Bill C-39 (S.C. 2026, c. 36) & HDI / Six Nations Land Rights (2025-26)
+      modern_successors:
+      - Ongoing data-gathering & counsel-review draft
+    linked_vectors:
+    - HAU-0008
+    - HAU-0010
+    primary_source: League of Nations petitions / PC 1629 (PENDING_PRIMARY_SOURCE)
+    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    source_families:
+    - government_archive
+    - research_lead
+    citation: 1924 PC 1629 Overthrow of Confederacy Council & Deskaheh at League of Nations (1923) (PENDING_PRIMARY_SOURCE)
+    evidence_hook: Data-gathering & counsel-review draft lead (not verified, not adjudicated).
+    source_artifact_id: null
+    sha256_hash: null
+    status: PENDING_PRIMARY_SOURCE
+    traceability_tier: 2
+    hardened_date: '2026-12-30'
+    vein_node: true

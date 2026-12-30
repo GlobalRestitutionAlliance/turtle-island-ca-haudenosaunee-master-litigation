@@ -12,3 +12,6 @@
   user-reported 2026 developments `USER_REPORTED_PENDING_VERIFICATION`.
 - **Next:** Phase D (.antigravity depth), Phase F (evidence harvest), Phase G (citation
   population, review-gated), Phase H (counsel review), Phase I (filing packages + CI).
+
+## 2026-12-30 — Retroactive Vein & Strata Engine (`v1.0.0`)
+- Wired ordered vein (`Bill C-39 (S.C. 2026, c. 36) & HDI / Six Nations Land Rights (2025-26)` → `1609 Champlain Encounter & 1613 Two Row Wampum (Kaswentha)`, **9** anchors), **7** stratum crosswalks, **3** economic interlock chains, **15** total vectors, **26** actors, **30** bidirectional edges, interactive Vein/Strata/Actor web. Local only (`0` remotes, NOT pushed).

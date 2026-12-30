@@ -1,75 +1,26 @@
-# HAUDENOSAUNEE CONFEDERACY — CANADA — MASTER LITIGATION FRAMEWORK
+# turtle-island-ca-haudenosaunee-master-litigation
 
-**Planned remote:** `GlobalRestitutionAlliance/turtle-island-ca-haudenosaunee-master-litigation` — *not yet created; GitHub creation
-requires the workspace TRIPLE AUTHORIZATION protocol (AGENTS.md §2).*
-**Template baseline:** `latam-us-cu-cuba-master-litigation` (Cuba quality bar)
-**Status:** SCAFFOLD (Phases A-C complete; Phase D registry scaffold added 2026-12-28; D-I pending) — `Generated: 2026-12-28`
-**Track:** curr | **Naming contract:** v2 (`ops-meta-repo-registry`)
+**Offending Nation:** Canada (Crown in Right of Canada) & Crown in Right of Ontario (`CA`) | **Affected People:** Haudenosaunee Confederacy (Six Nations of the Grand River, Tyendinaga, Oneida, Onondaga, Cayuga, Seneca, Tuscarora)
+**Sister Primary Repo:** `turtle-island-ca-nunavut-inuit-master-litigation`
+**Status:** `PHASE_D_F_LOCAL_COMMITTED_UNPUSHED` *(existing GRA remote preserved; NOT pushed; 22 vault artifacts locally hashed)*
 
----
+| Metric | Value |
+| :--- | :---: |
+| Evidence & Lead Vectors | **15** |
+| Retroactive Vein Anchors | **9** (`Bill C-39 (S.C. 2026, c. 36) & HDI / Six Nations Land Rights (2025-26)` → `1609 Champlain Encounter & 1613 Two Row Wampum (Kaswentha)`) |
+| Branched Strata Crosswalks | **7** |
+| Distinct Actor / Institution Nodes | **26** |
+| Bidirectional Graph Edges | **30** (`asym=0, dangling=0, self=0`) |
+| Economic Overlap Chains | **3** |
+| Verified Vectors | **0** *(data-gathering only; counsel handles verification)* |
 
-## Scope
+## Start Here
+- **Retroactive Vein & Strata Map:** [`00_Master_Knowledge_Base/Retroactive_Vein_Bill_C39_to_Haudenosaunee_First_Colonization.md`](00_Master_Knowledge_Base/Retroactive_Vein_Bill_C39_to_Haudenosaunee_First_Colonization.md)
+- **Interactive Matrix Web (Offline):** [`00_Master_Knowledge_Base/Master_Timeline_Matrix_Web.html`](00_Master_Knowledge_Base/Master_Timeline_Matrix_Web.html)
+- **Economic Overlap & Benefactors:** [`00_Master_Knowledge_Base/Economic_Overlap_and_Benefactor_Interlock_Matrix.md`](00_Master_Knowledge_Base/Economic_Overlap_and_Benefactor_Interlock_Matrix.md)
+- **Volunteer Pending-Sources Tracker:** [`TODO_PENDING_SOURCES/README.md`](TODO_PENDING_SOURCES/README.md)
+- **Chronology & Actor Matrix:** [`00_Master_Knowledge_Base/Master_Chronological_Vector_Timeline.md`](00_Master_Knowledge_Base/Master_Chronological_Vector_Timeline.md) · [`Master_Actor_Node_Matrix_Dashboard.md`](00_Master_Knowledge_Base/Master_Actor_Node_Matrix_Dashboard.md)
+- **Leverage Matrix:** [`00_Master_Knowledge_Base/Master_15_Vector_Leverage_Action_Matrix.csv`](00_Master_Knowledge_Base/Master_15_Vector_Leverage_Action_Matrix.csv)
+- **Drafts (`01`–`07`):** 9 MD+DOCX draft pairs (18 files) + speculative leads (`05_Strategic_Doctrines_and_Red_Team/02_Investigative_Hypotheses_and_Speculative_Leads.md`)
 
-- **Claimant polity / people:** Haudenosaunee (Kanien'kehá:ka, Onöndowa'ga:, Onyota'a:ka, Seneca-Cayuga, Tuscarora, Oneida communities)
-- **Offending nation:** Canada
-- **Movements represented:** Haudenosaunee Confederacy, Six Nations of the Grand River, Tyendinaga Mohawk Territory
-- **Objective:** Document, crosswalk, and preserve the evidentiary record of colonial
-  disposition, self-determination denial, occupation, resource extraction, and
-  related continuous liabilities — for restitution, accountability, and
-  self-determination support under international and domestic law.
-
-## Instrument Anchors (all verification required)
-
-- UNDRIP (2007); ICCPR; ICESCR (verification required)
-- Royal Proclamation Act 1763 (Canadian application — verify) (verification required)
-- Jay Treaty (verify) (verification required)
-- Regional human rights system (verify applicable instrument) (verification required)
-
-## Historical Anchors (verification required)
-
-Every anchor below is marked until a locally hashed primary-source artifact exists.
-No anchor may be marked `VERIFIED` without a SHA-256-hashed source artifact and
-human/legal sign-off.
-
-- **1760 British conquest and refugee incorporation into Haldimand-era grants (verify)** — `PENDING_PRIMARY_SOURCE`
-- **1763 Royal Proclamation as confederacy-recognized framework (verify Canadian application)** — `PENDING_PRIMARY_SOURCE`
-
-## Research Thoroughness Doctrine (binding — Cuba Baseline)
-
-Research in this repository follows the exemplar set by the Cuba repo's
-**Kennedy–Lansky–Onassis vector cluster** (`Master_Chronological_Vector_Timeline` +
-`Master_Actor_Node_Matrix`): the full historical continuum (200+ years where the record
-supports it) is treated as ONE evidentiary field of **sequential AND correlating events**,
-every located event is *potential* evidence until affirmatively excluded with logged
-rationale, and every actor cluster is wired multi-era with bidirectional cross-links.
-Full protocol: [`00_Master_Knowledge_Base/RESEARCH_PROTOCOL.md`](00_Master_Knowledge_Base/RESEARCH_PROTOCOL.md).
-Workspace-wide codification: `CUBA_BASELINE_STANDARD.md`.
-
-## Guardrails (non-negotiable)
-
-- No fabricated citations, docket numbers, archival IDs, dollar figures, or authenticated-evidence claims.
-- Public captures are `PUBLIC_CAPTURE_UNAUTHENTICATED` until custodian/legal authentication.
-- No citation marked `VERIFIED` without local hashed source artifact + human sign-off.
-- Backup before overwrite (`99_Archives_and_Manifests/pre_bolster_backup/`).
-- Vector/Node Construction Doctrine applies to every actor node (multi-actor completeness,
-  follow-the-money, motive & quid-pro-quo, beneficiary analysis, timeline placement,
-  graph wiring, evidentiary omega, completeness bias, audit gate, tier discipline).
-
-## Primary Source Portals (seed registry)
-
-- Library and Archives Canada
-- Six Nations of the Grand River band office records (verify)
-- Specific Claims Tribunal Canada decisions
-- Indigenous Services Canada records (verify)
-
-## Key Paths
-
-- `00_Master_Knowledge_Base/` — crosswalks, dossier, source registries
-- `01`-`07` — pleadings, discovery, motions, tribunals, strategy, trial/appellate, enforcement
-- `03_Evidentiary_Exhibits/` — source registries, intake logs, immutable ledger
-- `99_Archives_and_Manifests/` — review checklists, filing package index
-- `VERIFICATION_KEYS/sha256_manifest.txt` — integrity manifest
-
-> Cross-referenced repos for this campaign family are linked in
-> `00_Master_Knowledge_Base/executive_summary_dossier.md`. This repo carries the
-> Canada offending-nation dimension only (v2 naming contract).
+- **Local Hashed Evidence Intake:** [`03_Evidentiary_Exhibits/EVIDENCE_INTAKE_LOG.md`](03_Evidentiary_Exhibits/EVIDENCE_INTAKE_LOG.md) (**22** `PUBLIC_CAPTURE_UNAUTHENTICATED`, **0** failed/missing)

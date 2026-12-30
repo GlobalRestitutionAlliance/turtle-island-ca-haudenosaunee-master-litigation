@@ -1,0 +1,15 @@
+{
+  "key": "BRIEF_HOPA_PORT",
+  "filename": "BRIEF_HOPA_PORT.pdf",
+  "origin": "DIRECT_OURCOMMONS_CC39_HARVEST",
+  "url": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14314319/br-external/HamiltonOshawaPortAuthority-e.pdf",
+  "final_url": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14314319/br-external/HamiltonOshawaPortAuthority-e.pdf",
+  "http_status": 200,
+  "content_type": "application/pdf",
+  "sha256": "b2d52fe3ade37e177cf1558efd62aed0803fa09758cb83cad21afd0bff4f05d8",
+  "bytes": 554732,
+  "status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "captured_at": "2026-12-30T07:45:34.111917+00:00",
+  "custodian": "GRA automated local harvest (pending human/counsel review)",
+  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/BRIEF_HOPA_PORT.pdf"
+}
