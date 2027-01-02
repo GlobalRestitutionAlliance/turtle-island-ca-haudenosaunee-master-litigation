@@ -1,0 +1,60 @@
+vector_index:
+  campaign: turtle-island-ca-on-qc-haudenosaunee-master-litigation
+  engine: retroactive_vein_strata_engine v1.0.0
+  stratum: S6_FIRST_COLONIZATION
+  total_vectors: 1
+  last_updated: '2026-12-30T07:46:59.545049+00:00'
+  vectors:
+  - vector_id: HAU-0013
+    vector_name: 1609 Champlain Clash & 1613 Two Row Wampum (Kaswentha)
+    historical_date: 1609-1613
+    year_start: 1609
+    year_end: 1613
+    era: S6_FIRST_COLONIZATION
+    category: Earliest European Colonization (Haudenosaunee)
+    significance: CRITICAL
+    stratum: S6_FIRST_COLONIZATION
+    sector: CA_Strata
+    description: Samuel de Champlain fired firearms against Mohawk warriors (1609, Lake Champlain) inaugurating
+      French-Haudenosaunee conflict; four years later, the 1613 Two Row Wampum (Kaswentha) with Dutch traders established
+      the foundational parallel-sovereignty treaty covenant.
+    actors_and_roles:
+    - name: Samuel de Champlain / Dutch West India Co.
+      category: STATE
+      role: French military / Dutch treaty counterparts
+      interest: Fur-trade river hegemony
+    - name: Haudenosaunee Confederacy
+      category: FIRST_NATION
+      role: Sovereign treaty maker
+      interest: Non-interference & parallel paths
+    follow_the_money: Dutch-Mohawk trade belt anchored Manhattan/Hudson Valley fur economy for decades.
+    motive_and_quid_pro_quo: Guarantee mutual peace without either sovereign steering the other's vessel.
+    beneficiaries_and_losers:
+      winners:
+      - European fur-trade merchants
+      losers:
+      - Disrupted nations drawn into Beaver Wars
+      successors: []
+    timeline_links:
+      antecedents:
+      - 1609 Champlain Encounter & 1613 Two Row Wampum (Kaswentha)
+      aftermath:
+      - Bill C-39 (S.C. 2026, c. 36) & HDI / Six Nations Land Rights (2025-26)
+      modern_successors:
+      - Ongoing data-gathering & counsel-review draft
+    linked_vectors:
+    - HAU-0009
+    - HAU-VEC-0002
+    primary_source: Oral Confederacy archive & Dutch archival leads (PENDING_PRIMARY_SOURCE)
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation
+    source_families:
+    - government_archive
+    - research_lead
+    citation: 1609 Champlain Clash & 1613 Two Row Wampum (Kaswentha) (PENDING_PRIMARY_SOURCE)
+    evidence_hook: Data-gathering & counsel-review draft lead (not verified, not adjudicated).
+    source_artifact_id: null
+    sha256_hash: null
+    status: PENDING_PRIMARY_SOURCE
+    traceability_tier: 2
+    hardened_date: '2026-12-30'
+    vein_node: true

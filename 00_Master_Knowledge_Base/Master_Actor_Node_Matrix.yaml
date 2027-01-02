@@ -1,126 +1,55 @@
 campaign: turtle-island-ca-on-qc-haudenosaunee-master-litigation
-total_entities: 26
+total_entities: 33
 entities:
 - name: Crown in Right of Canada
   category: STATE
   span: 2021-2026
   mentions: 3
   vectors:
-  - HAU-0005
-  - HAU-0004
   - HAU-0001
-- name: Haudenosaunee Confederacy
-  category: FIRST_NATION
-  span: 1609-1784
-  mentions: 2
+  - HAU-0004
+  - HAU-0005
+- name: Lake Eagle (CC39 brief filer)
+  category: CC39_BRIEF_FILER
+  span: 2025-2026
+  mentions: 3
   vectors:
-  - HAU-0013
-  - HAU-VEC-0001
-- name: Supreme Court of Canada
-  category: COURT
-  span: 1982-2024
-  mentions: 2
-  vectors:
-  - HAU-0007
-  - HAU-0006
+  - HAU-s7w2-0003
 - name: Parliament of Canada (45th Parl., 1st Sess.)
   category: LEGISLATURE
   span: 2025-2026
   mentions: 2
   vectors:
-  - HAU-0004
   - HAU-0001
+  - HAU-0004
 - name: Assembly of First Nations (AFN)
   category: INDIGENOUS_ORG
   span: 2025-2026
   mentions: 2
   vectors:
-  - HAU-0004
   - HAU-0001
-- name: Papacy / Holy See (Vatican)
-  category: CHURCH
-  span: 1452-1763
-  mentions: 1
-  vectors:
-  - HAU-0009
-- name: British Crown & French Crown
-  category: STATE
-  span: 1452-1763
-  mentions: 1
-  vectors:
-  - HAU-0009
-- name: Samuel de Champlain / Dutch West India Co.
-  category: STATE
-  span: 1609-1613
-  mentions: 1
-  vectors:
-  - HAU-0013
-- name: British Crown (Sir Frederick Haldimand)
-  category: STATE
-  span: 1760-1784
-  mentions: 1
-  vectors:
-  - HAU-VEC-0001
-- name: British Crown (Sir William Johnson)
-  category: STATE
-  span: 1763-1764
-  mentions: 1
-  vectors:
-  - HAU-VEC-0002
-- name: Crown / Indian Department / Grand River Navigation Co.
-  category: CORPORATION
-  span: 1784-1850
-  mentions: 1
-  vectors:
-  - HAU-0012
-- name: Department of Indian Affairs (later INAC / ISC / CIRNAC)
-  category: AGENCY
-  span: 1867-1996
-  mentions: 1
-  vectors:
-  - HAU-0008
-- name: Christian Churches (Catholic, Anglican, United, Presbyterian)
-  category: CHURCH
-  span: 1867-1996
-  mentions: 1
-  vectors:
-  - HAU-0008
-- name: RCMP / North-West Mounted Police
-  category: MILITARY_POLICE
-  span: 1867-1996
-  mentions: 1
-  vectors:
-  - HAU-0008
-- name: Canada / Duncan Campbell Scott / RCMP
-  category: STATE
-  span: 1923-1924
-  mentions: 1
-  vectors:
-  - HAU-0011
-- name: Haudenosaunee Development Institute (HDI)
-  category: INDIGENOUS_ORG
-  span: 1995-2026
-  mentions: 1
-  vectors:
-  - HAU-0010
-- name: Six Nations of the Grand River
-  category: FIRST_NATION
-  span: 1995-2026
-  mentions: 1
-  vectors:
-  - HAU-0010
-- name: Mikisew Cree First Nation
-  category: FIRST_NATION
-  span: 2012-2019
-  mentions: 1
+  - HAU-0004
+- name: Supreme Court of Canada
+  category: COURT
+  span: 1982-2024
+  mentions: 2
   vectors:
   - HAU-0006
-- name: NWAC / Indigenous Leadership Initiative / Amnesty International
-  category: INDIGENOUS_ORG
-  span: 2021-2026
-  mentions: 1
+  - HAU-0007
+- name: Haudenosaunee Confederacy
+  category: FIRST_NATION
+  span: 1609-1784
+  mentions: 2
   vectors:
-  - HAU-0005
+  - HAU-VEC-0001
+  - HAU-0013
+- name: Kebaowek First Nation v. Canadian Nuclear Laboratories Ltd.
+  category: CASE_AUTHORITY_CITED
+  span: 2025-2026
+  mentions: 2
+  vectors:
+  - HAU-s7w2-0003
+  - HAU-s7w2-0004
 - name: Prime Minister Mark Carney / Federal Cabinet
   category: EXECUTIVE
   span: 2026-2026
@@ -163,3 +92,117 @@ entities:
   mentions: 1
   vectors:
   - HAU-0003
+- name: NWAC / Indigenous Leadership Initiative / Amnesty International
+  category: INDIGENOUS_ORG
+  span: 2021-2026
+  mentions: 1
+  vectors:
+  - HAU-0005
+- name: Mikisew Cree First Nation
+  category: FIRST_NATION
+  span: 2012-2019
+  mentions: 1
+  vectors:
+  - HAU-0006
+- name: Haudenosaunee Development Institute (HDI)
+  category: INDIGENOUS_ORG
+  span: 1995-2026
+  mentions: 1
+  vectors:
+  - HAU-0010
+- name: Six Nations of the Grand River
+  category: FIRST_NATION
+  span: 1995-2026
+  mentions: 1
+  vectors:
+  - HAU-0010
+- name: Department of Indian Affairs (later INAC / ISC / CIRNAC)
+  category: AGENCY
+  span: 1867-1996
+  mentions: 1
+  vectors:
+  - HAU-0008
+- name: Christian Churches (Catholic, Anglican, United, Presbyterian)
+  category: CHURCH
+  span: 1867-1996
+  mentions: 1
+  vectors:
+  - HAU-0008
+- name: RCMP / North-West Mounted Police
+  category: MILITARY_POLICE
+  span: 1867-1996
+  mentions: 1
+  vectors:
+  - HAU-0008
+- name: Canada / Duncan Campbell Scott / RCMP
+  category: STATE
+  span: 1923-1924
+  mentions: 1
+  vectors:
+  - HAU-0011
+- name: Crown / Indian Department / Grand River Navigation Co.
+  category: CORPORATION
+  span: 1784-1850
+  mentions: 1
+  vectors:
+  - HAU-0012
+- name: British Crown (Sir Frederick Haldimand)
+  category: STATE
+  span: 1760-1784
+  mentions: 1
+  vectors:
+  - HAU-VEC-0001
+- name: British Crown (Sir William Johnson)
+  category: STATE
+  span: 1763-1764
+  mentions: 1
+  vectors:
+  - HAU-VEC-0002
+- name: Papacy / Holy See (Vatican)
+  category: CHURCH
+  span: 1452-1763
+  mentions: 1
+  vectors:
+  - HAU-0009
+- name: British Crown & French Crown
+  category: STATE
+  span: 1452-1763
+  mentions: 1
+  vectors:
+  - HAU-0009
+- name: Samuel de Champlain / Dutch West India Co.
+  category: STATE
+  span: 1609-1613
+  mentions: 1
+  vectors:
+  - HAU-0013
+- name: Mining Qma (CC39 brief filer)
+  category: CC39_BRIEF_FILER
+  span: 2025-2026
+  mentions: 1
+  vectors:
+  - HAU-s7w2-0001
+- name: Hopa Port (CC39 brief filer)
+  category: CC39_BRIEF_FILER
+  span: 2025-2026
+  mentions: 1
+  vectors:
+  - HAU-s7w2-0002
+- name: Amc (CC39 brief filer)
+  category: CC39_BRIEF_FILER
+  span: 2025-2026
+  mentions: 1
+  vectors:
+  - HAU-s7w2-0004
+- name: Miningwatch (CC39 brief filer)
+  category: CC39_BRIEF_FILER
+  span: 2025-2026
+  mentions: 1
+  vectors:
+  - HAU-s7w2-0005
+- name: Reference re Impact Assessment Act, 2023 SCC 23
+  category: CASE_AUTHORITY_CITED
+  span: 2025-2026
+  mentions: 1
+  vectors:
+  - HAU-s7w2-0005

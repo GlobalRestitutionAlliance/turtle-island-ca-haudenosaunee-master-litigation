@@ -1,0 +1,64 @@
+vector_index:
+  campaign: turtle-island-ca-on-qc-haudenosaunee-master-litigation
+  engine: retroactive_vein_strata_engine v1.0.0
+  stratum: S2_HALDIMAND_DISPUTES_AND_LITIGATION
+  total_vectors: 1
+  last_updated: '2026-12-30T07:46:59.545049+00:00'
+  vectors:
+  - vector_id: HAU-0010
+    vector_name: Haudenosaunee Development Institute (HDI), Land Back Lane & Six Nations Accounting Action
+    historical_date: 1995-2026
+    year_start: 1995
+    year_end: 2026
+    era: S2_HALDIMAND_DISPUTES_AND_LITIGATION
+    category: Active Accounting & Development
+    significance: CRITICAL
+    stratum: S2_HALDIMAND_DISPUTES_AND_LITIGATION
+    sector: CA_Strata
+    description: Six Nations of the Grand River (filed 1995, active 2024-26 Ontario Superior Court trial) seeks
+      equitable accounting for 200+ years of misappropriated Haldimand Tract trust funds, land sales, and canal
+      diversions. Meanwhile HDI filed a Bill C-39 brief asserting Confederacy sovereignty over southern Ontario
+      development.
+    actors_and_roles:
+    - name: Haudenosaunee Development Institute (HDI)
+      category: INDIGENOUS_ORG
+      role: CC39 brief filer
+      interest: Protect Confederacy jurisdiction & Haldimand fees
+    - name: Six Nations of the Grand River
+      category: FIRST_NATION
+      role: Litigants (1995 action)
+      interest: Full trust-fund accounting & land redress
+    follow_the_money: Uncounted historical trust principal & compound interest diverted into Grand River Navigation
+      Co. (1834) & Ontario infrastructure.
+    motive_and_quid_pro_quo: Enforce Crown fiduciary accounting & halt unconsented suburban/industrial development.
+    beneficiaries_and_losers:
+      winners:
+      - Historic Ontario land purchasers & municipalities
+      losers:
+      - Six Nations Confederacy & citizens
+      successors: []
+    timeline_links:
+      antecedents:
+      - 1609 Champlain Encounter & 1613 Two Row Wampum (Kaswentha)
+      aftermath:
+      - Bill C-39 (S.C. 2026, c. 36) & HDI / Six Nations Land Rights (2025-26)
+      modern_successors:
+      - Ongoing data-gathering & counsel-review draft
+    linked_vectors:
+    - HAU-0001
+    - HAU-0011
+    - HAU-0012
+    - HAU-VEC-0001
+    primary_source: HDI CC39 brief (local vault); ONSC docket 1995 action (PENDING_PRIMARY_SOURCE)
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation
+    source_families:
+    - government_archive
+    - research_lead
+    citation: Haudenosaunee Development Institute (HDI), Land Back Lane & Six Nations Accounting Action (PENDING_PRIMARY_SOURCE)
+    evidence_hook: Data-gathering & counsel-review draft lead (not verified, not adjudicated).
+    source_artifact_id: BRIEF_HDI
+    sha256_hash: e4910806ccf09b4e7aa1bff29a9b7d286fafee2fb21734d59bcdde83ba0f0768
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    traceability_tier: 2
+    hardened_date: '2026-12-30'
+    vein_node: true

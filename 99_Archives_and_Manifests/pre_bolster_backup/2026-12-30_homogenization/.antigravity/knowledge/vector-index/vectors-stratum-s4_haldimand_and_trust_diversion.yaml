@@ -1,0 +1,168 @@
+vector_index:
+  campaign: turtle-island-ca-on-qc-haudenosaunee-master-litigation
+  engine: retroactive_vein_strata_engine v1.0.0
+  stratum: S4_HALDIMAND_AND_TRUST_DIVERSION
+  total_vectors: 3
+  last_updated: '2026-12-30T07:46:59.545049+00:00'
+  vectors:
+  - vector_id: HAU-0012
+    vector_name: Grand River Navigation Co. (1834), 999-Year Leases & Shrinking of the Haldimand Tract (95% Lost)
+    historical_date: 1784-1850
+    year_start: 1784
+    year_end: 1850
+    era: S4_HALDIMAND_AND_TRUST_DIVERSION
+    category: Fiduciary Trust Diversion
+    significance: CRITICAL
+    stratum: S4_HALDIMAND_AND_TRUST_DIVERSION
+    sector: CA_Strata
+    description: From 950,000 acres (1784) to ~46,000 acres (~4.8%), the Haldimand Tract was depleted via disputed
+      999-year leases, unauthorized Crown sales, and Crown diversion of Six Nations trust funds to capitalize the
+      insolvent Grand River Navigation Co. (1834) & Welland/Plank Road infrastructure.
+    actors_and_roles:
+    - name: Crown / Indian Department / Grand River Navigation Co.
+      category: CORPORATION
+      role: Trustees & insolvent beneficiary
+      interest: Fund settler canal/road speculation using Six Nations capital
+    follow_the_money: Direct diversion of Indigenous trust principal into settler infrastructure that flooded Six
+      Nations lands & collapsed financially.
+    motive_and_quid_pro_quo: Finance Upper Canada public works off Six Nations' trust ledger.
+    beneficiaries_and_losers:
+      winners:
+      - Settler towns (Brantford, Kitchener-Waterloo, Cambridge, Caledonia)
+      losers:
+      - Six Nations of the Grand River
+      successors: []
+    timeline_links:
+      antecedents:
+      - 1609 Champlain Encounter & 1613 Two Row Wampum (Kaswentha)
+      aftermath:
+      - Bill C-39 (S.C. 2026, c. 36) & HDI / Six Nations Land Rights (2025-26)
+      modern_successors:
+      - Ongoing data-gathering & counsel-review draft
+    linked_vectors:
+    - HAU-0008
+    - HAU-0010
+    - HAU-VEC-0001
+    - HAU-VEC-0002
+    primary_source: Six Nations Trust Fund archival record (PENDING_PRIMARY_SOURCE)
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation
+    source_families:
+    - government_archive
+    - research_lead
+    citation: Grand River Navigation Co. (1834), 999-Year Leases & Shrinking of the Haldimand Tract (95% Lost) (PENDING_PRIMARY_SOURCE)
+    evidence_hook: Data-gathering & counsel-review draft lead (not verified, not adjudicated).
+    source_artifact_id: null
+    sha256_hash: null
+    status: PENDING_PRIMARY_SOURCE
+    traceability_tier: 2
+    hardened_date: '2026-12-30'
+    vein_node: true
+  - vector_id: HAU-VEC-0001
+    vector_name: 1760 British conquest and refugee incorporation into Haldimand-era grants (verify)
+    historical_date: 1760-1784
+    year_start: 1760
+    year_end: 1784
+    era: S4_HALDIMAND_AND_TRUST_DIVERSION
+    category: Imperial Transition
+    significance: CRITICAL
+    stratum: S4_HALDIMAND_AND_TRUST_DIVERSION
+    sector: CA_Strata
+    description: Preserved existing skeleton vector. Following 1760 conquest of New France and 1783 Treaty of Paris
+      (which omitted Britain's Haudenosaunee allies), Governor Frederick Haldimand issued the Oct. 25, 1784 Proclamation
+      granting 6 miles each side of the Grand River from source to Lake Erie (~950,000 acres).
+    actors_and_roles:
+    - name: British Crown (Sir Frederick Haldimand)
+      category: STATE
+      role: Proclamation grantor
+      interest: Compensate allied Six Nations displaced from New York
+    - name: Haudenosaunee Confederacy
+      category: FIRST_NATION
+      role: Allied sovereign confederacy
+      interest: Permanent Grand River homeland
+    follow_the_money: Compensation for vast lost New York homelands (~millions of acres) replaced with Grand River
+      tract subsequently stripped to <5%.
+    motive_and_quid_pro_quo: Contain loyalist-war backlash while creating buffer along Lake Erie.
+    beneficiaries_and_losers:
+      winners:
+      - US states seizing NY Haudenosaunee lands
+      - British Crown
+      losers:
+      - Six Nations Confederacy
+      successors: []
+    timeline_links:
+      antecedents:
+      - 1609 Champlain Encounter & 1613 Two Row Wampum (Kaswentha)
+      aftermath:
+      - Bill C-39 (S.C. 2026, c. 36) & HDI / Six Nations Land Rights (2025-26)
+      modern_successors:
+      - Ongoing data-gathering & counsel-review draft
+    linked_vectors:
+    - HAU-0001
+    - HAU-0009
+    - HAU-0010
+    - HAU-0012
+    - HAU-VEC-0002
+    primary_source: Haldimand Proclamation 1784 (PENDING_PRIMARY_SOURCE)
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation
+    source_families:
+    - government_archive
+    - research_lead
+    citation: 1760 British conquest and refugee incorporation into Haldimand-era grants (verify) (PENDING_PRIMARY_SOURCE)
+    evidence_hook: Data-gathering & counsel-review draft lead (not verified, not adjudicated).
+    source_artifact_id: null
+    sha256_hash: null
+    status: PENDING_PRIMARY_SOURCE
+    traceability_tier: 2
+    hardened_date: '2026-12-30'
+    vein_node: true
+  - vector_id: HAU-VEC-0002
+    vector_name: 1763 Royal Proclamation as confederacy-recognized framework (verify Canadian application)
+    historical_date: 1763-1764
+    year_start: 1763
+    year_end: 1764
+    era: S4_HALDIMAND_AND_TRUST_DIVERSION
+    category: Imperial Charter
+    significance: CRITICAL
+    stratum: S4_HALDIMAND_AND_TRUST_DIVERSION
+    sector: CA_Strata
+    description: Preserved existing skeleton vector. Ratified at the 1764 Treaty of Niagara (Two-Row & Covenant
+      Chain wampum belts), establishing Crown-only land-purchase rule breached repeatedly across the Haldimand Tract.
+    actors_and_roles:
+    - name: British Crown (Sir William Johnson)
+      category: STATE
+      role: Superintendent of Indian Affairs
+      interest: Post-Pontiac diplomatic peace
+    follow_the_money: Crown preemption monopoly leveraged for below-market land conversions.
+    motive_and_quid_pro_quo: Stabilize Great Lakes fur trade post-1763.
+    beneficiaries_and_losers:
+      winners:
+      - British imperial trade
+      losers:
+      - Haudenosaunee & Anishinaabe Confederacy allies
+      successors: []
+    timeline_links:
+      antecedents:
+      - 1609 Champlain Encounter & 1613 Two Row Wampum (Kaswentha)
+      aftermath:
+      - Bill C-39 (S.C. 2026, c. 36) & HDI / Six Nations Land Rights (2025-26)
+      modern_successors:
+      - Ongoing data-gathering & counsel-review draft
+    linked_vectors:
+    - HAU-0001
+    - HAU-0009
+    - HAU-0012
+    - HAU-0013
+    - HAU-VEC-0001
+    primary_source: Royal Proclamation 1763 (local vault)
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation
+    source_families:
+    - government_archive
+    - research_lead
+    citation: 1763 Royal Proclamation as confederacy-recognized framework (verify Canadian application) (PENDING_PRIMARY_SOURCE)
+    evidence_hook: Data-gathering & counsel-review draft lead (not verified, not adjudicated).
+    source_artifact_id: ROYAL_PROCLAMATION_1763
+    sha256_hash: eec871a6dcb75564753bd2cceba842b20ac1661434685965490240f0bc6c4945
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    traceability_tier: 2
+    hardened_date: '2026-12-30'
+    vein_node: true

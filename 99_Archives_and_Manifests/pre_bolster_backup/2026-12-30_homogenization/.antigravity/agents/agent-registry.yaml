@@ -1,0 +1,24 @@
+campaign: turtle-island-ca-on-qc-haudenosaunee-master-litigation
+total_agents: 7
+agents:
+- id: retroactive-vein-mapper
+  role: Reverse-chronological spine & strata linking
+  status: ACTIVE_SCAFFOLD
+- id: bill-c39-statutory-analyst
+  role: S.C. 2026, c. 36 & predecessor omnibus comparison
+  status: ACTIVE_SCAFFOLD
+- id: actor-money-tracer
+  role: Follow-the-money, corporate successors & benefactors
+  status: ACTIVE_SCAFFOLD
+- id: primary-source-harvester
+  role: Public capture with FIPS 180-4 SHA-256 sidecars
+  status: ACTIVE_SCAFFOLD
+- id: treaty-title-crosslinker
+  role: Section 35, UNDRIP Act, historic & modern treaties
+  status: ACTIVE_SCAFFOLD
+- id: counsel-draft-preparer
+  role: Formal-register MD+DOCX drafts (01-07, unfiled)
+  status: ACTIVE_SCAFFOLD
+- id: completeness-auditor
+  role: 10-point doctrine, parity, LF & secret verification
+  status: ACTIVE_SCAFFOLD
