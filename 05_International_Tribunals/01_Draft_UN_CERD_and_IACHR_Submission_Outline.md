@@ -1,7 +1,7 @@
 # Draft International Submissions Outline (UN CERD Early Warning / UNSR / IACHR)
 
 > **DRAFT FOR QUALIFIED COUNSEL REVIEW — NOT FILED — NOT LEGAL ADVICE — PENDING VERIFICATION**
-> Campaign: turtle-island-ca-on-qc-haudenosaunee-master-litigation | Offender: Canada (Crown in Right of Canada) & Crown in Right of Ontario | Affected: Haudenosaunee Confederacy (Six Nations of the Grand River, Tyendinaga, Oneida, Onondaga, Cayuga, Seneca, Tuscarora) | Updated: 2026-12-30
+> Campaign: turtle-island-ca-on-haudenosaunee-master-litigation | Offender: Canada (Crown in Right of Canada) & Crown in Right of Ontario | Affected: Haudenosaunee Confederacy (Six Nations of the Grand River, Tyendinaga, Oneida, Onondaga, Cayuga, Seneca, Tuscarora) | Updated: 2026-12-30
 
 ## 1. Applicable International Instruments
 

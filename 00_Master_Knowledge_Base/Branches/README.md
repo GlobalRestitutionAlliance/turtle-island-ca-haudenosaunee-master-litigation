@@ -1,4 +1,4 @@
-# Modular Branches Directory — turtle-island-ca-on-qc-haudenosaunee-master-litigation
+# Modular Branches Directory — turtle-island-ca-on-haudenosaunee-master-litigation
 
 **Engine:** `3d-timeline-engine/1.0` | **Clean Vectors:** **15** | **Quarantined/Flagged NIC Shards:** **0** | **Clean Ledger Exhibits:** **22**
 

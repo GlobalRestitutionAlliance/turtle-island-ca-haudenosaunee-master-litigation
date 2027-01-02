@@ -1,5 +1,5 @@
 schema_version: '1.0'
-campaign: turtle-island-ca-on-qc-haudenosaunee-master-litigation
+campaign: turtle-island-ca-on-haudenosaunee-master-litigation
 total_bridges: 2
 cross_repo_bridges:
 - target_slug: turtle-island-ca-qc-kanienkehaka-master-litigation

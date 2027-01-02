@@ -1,6 +1,6 @@
 # RETROACTIVE VEIN: Bill C-39 (S.C. 2026, c. 36) & HDI / Six Nations Land Rights (2025-26) → 1609 Champlain Encounter & 1613 Two Row Wampum (Kaswentha)
 
-**Campaign:** `turtle-island-ca-on-qc-haudenosaunee-master-litigation` | **Offending Nation:** Canada (Crown in Right of Canada) & Crown in Right of Ontario (`CA`) | **Affected People:** Haudenosaunee Confederacy (Six Nations of the Grand River, Tyendinaga, Oneida, Onondaga, Cayuga, Seneca, Tuscarora)
+**Campaign:** `turtle-island-ca-on-haudenosaunee-master-litigation` | **Offending Nation:** Canada (Crown in Right of Canada) & Crown in Right of Ontario (`CA`) | **Affected People:** Haudenosaunee Confederacy (Six Nations of the Grand River, Tyendinaga, Oneida, Onondaga, Cayuga, Seneca, Tuscarora)
 **Engine:** `retroactive_vein_strata_engine.py v1.0.0` | **Updated:** 2026-12-30
 > *Data-gathering, research-mapping & draft-preparation artifact — NOT verified, NOT adjudicated, NOT legal advice.*
 

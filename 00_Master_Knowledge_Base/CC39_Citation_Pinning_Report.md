@@ -1,4 +1,4 @@
-# Evidence-to-Draft Citation Pinning Report — `turtle-island-ca-on-qc-haudenosaunee-master-litigation`
+# Evidence-to-Draft Citation Pinning Report — `turtle-island-ca-on-haudenosaunee-master-litigation`
 
 **Generated:** 2027-01-02T08:59:45Z | **Bound Briefs in Repo Ledger:** **22** | **Draft Citations Pinned (Local SHA-256 + Page):** **6** | **Vault-Only Unbound Leads:** **7**
 > *Mechanical page-span pinning from `cc39_corpus_fts5.sqlite` (`PUBLIC_CAPTURE_UNAUTHENTICATED`). Zero legal verification claimed — Phase H qualified counsel must review original PDFs.*

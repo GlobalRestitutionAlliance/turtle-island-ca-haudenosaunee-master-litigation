@@ -1,7 +1,7 @@
 # 06_Weaponized_Pleadings — Haudenosaunee Confederacy communities
 
 **Status:** `SCAFFOLD` — seed directory only. No filing, no cited instrument, no asserted claim.
-**Repository:** `turtle-island-ca-on-qc-haudenosaunee-master-litigation`
+**Repository:** `turtle-island-ca-on-haudenosaunee-master-litigation`
 **Updated:** 2026-12-30
 
 ## Purpose

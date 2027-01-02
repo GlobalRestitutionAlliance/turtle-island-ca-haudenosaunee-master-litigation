@@ -1,6 +1,6 @@
-# `.opencode/` — Repository-Local Hermetic Tooling (`turtle-island-ca-on-qc-haudenosaunee-master-litigation`)
+# `.opencode/` — Repository-Local Hermetic Tooling (`turtle-island-ca-on-haudenosaunee-master-litigation`)
 
-**Scope:** this directory belongs to `turtle-island-ca-on-qc-haudenosaunee-master-litigation` and is self-contained. It contains no campaign
+**Scope:** this directory belongs to `turtle-island-ca-on-haudenosaunee-master-litigation` and is self-contained. It contains no campaign
 prose — only deterministic, repo-relative validation tooling used by maintainers and CI.
 
 ## Contents

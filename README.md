@@ -1,7 +1,7 @@
-# turtle-island-ca-on-qc-haudenosaunee-master-litigation
+# turtle-island-ca-on-haudenosaunee-master-litigation
 
 **Offending Nation:** Canada (Crown in Right of Canada) & Crown in Right of Ontario (`CA`) | **Affected People:** Haudenosaunee Confederacy (Six Nations of the Grand River, Tyendinaga, Oneida, Onondaga, Cayuga, Seneca, Tuscarora)
-**Repository Status:** `LIVE_PUBLIC_GRA` — `https://github.com/GlobalRestitutionAlliance/turtle-island-ca-on-qc-haudenosaunee-master-litigation`
+**Repository Status:** `LIVE_PUBLIC_GRA` — `https://github.com/GlobalRestitutionAlliance/turtle-island-ca-on-haudenosaunee-master-litigation`
 **Template Baseline:** `latam-us-cu-cuba-master-litigation` (`CUBA_BASELINE_STANDARD.md` — canonical `00`–`09`+`99` layout, `3d-timeline-engine/1.0`)
 **Primary Sister Flagship:** [`turtle-island-ca-nu-nunavut-inuit-master-litigation`](https://github.com/GlobalRestitutionAlliance/turtle-island-ca-nu-nunavut-inuit-master-litigation)
 **Updated:** 2027-01-02

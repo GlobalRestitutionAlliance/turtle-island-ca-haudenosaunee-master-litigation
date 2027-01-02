@@ -22,7 +22,7 @@
 
 | Dimension | Repository | Status |
 |---|---|---|
-| This repo (primary offender) | `turtle-island-ca-on-qc-haudenosaunee-master-litigation` | SCAFFOLD |
+| This repo (primary offender) | `turtle-island-ca-on-haudenosaunee-master-litigation` | SCAFFOLD |
 | Related dimension repos | see `README.md` cross-refs and `ops-meta-repo-registry` | PENDING |
 
 ## 5. Research Thoroughness Doctrine
